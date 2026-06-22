@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain-community
+langchain-ollama
+redis
+python-dotenv
+fastapi
+uvicorn
